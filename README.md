@@ -26,7 +26,6 @@ I'm a **Full Stack Developer** with nearly **4 years of experience** building sc
 
 My focus: **performance, SEO, and clean user experience** — from architecture to deployment.
 
-- 🔭 Currently building **BuildEase** — a multi-tenant construction ERP with advanced Joint Venture finance workflows
 - 🤖 Passionate about applying **AI/LLMs** to solve real product problems
 - ⚡ Track record of measurable impact — e.g. **40% faster load times** after a React → Next.js migration
 - 🌍 Experience working with remote teams across the **UK, UAE**, and beyond
@@ -112,16 +111,6 @@ Led a full migration from React.js to Next.js, boosting SEO rankings and cutting
 
 <br/>
 
-## 📈 GitHub Stats
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jamshaid&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jamshaid&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jamshaid&theme=tokyonight&hide_border=true" />
-</div>
 
 <br/>
 
