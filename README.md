@@ -14,7 +14,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=4E9BFF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+(MERN+%7C+Next.js+%7C+Vue.js);Building+Scalable%2C+AI-Powered+Web+Apps;OpenAI+%7C+LLMs+%7C+Generative+AI+Integrations;4%2B+Years+of+Production+Engineering" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=4E9BFF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+(MERN+%7C+Next.js+%7C+Vue.js);Building+Scalable%2C+AI-Powered+Web+Apps;LangChain+%7C+LangGraph+%7C+RAG+%7C+AI+Agents;4%2B+Years+of+Production+Engineering" alt="Typing SVG" />
 
 </div>
 
@@ -26,7 +26,7 @@ I'm a **Full Stack Developer** with nearly **4 years of experience** building sc
 
 My focus: **performance, SEO, and clean user experience** — from architecture to deployment.
 
-- 🤖 Passionate about applying **AI/LLMs** to solve real product problems
+- 🤖 Building **AI agents and RAG pipelines** with LangChain, LangGraph, tool calling and vector databases (Pinecone)
 - ⚡ Track record of measurable impact — e.g. **40% faster load times** after a React → Next.js migration
 - 🌍 Experience working with remote teams across the **UK, UAE**, and beyond
 
@@ -35,6 +35,28 @@ My focus: **performance, SEO, and clean user experience** — from architecture 
 ## 🛠️ Tech Stack
 
 <div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=ts,js,python&theme=dark" />
+
+**AI / LLM**
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" />
+<img src="https://img.shields.io/badge/RAG-2b5876?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI_Agents-2b5876?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Tool_Calling-2b5876?style=for-the-badge" />
+<br/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+<br/>
+<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Cohere_Embeddings-39594D?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" />
 
 **Frontend**
 
