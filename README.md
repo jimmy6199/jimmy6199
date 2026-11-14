@@ -88,7 +88,7 @@ Automated job scraping and aggregation pipeline with Square payment integration 
 </td>
 <td width="50%" valign="top">
 
-### 🛍️ LIBAS — E-Commerce Migration
+### 🛍️ E-Commerce Migration
 Led a full migration from React.js to Next.js, boosting SEO rankings and cutting page load times by **40%**, plus Algolia-powered search and filtering.
 
 **Stack:** Next.js · Algolia
@@ -96,21 +96,6 @@ Led a full migration from React.js to Next.js, boosting SEO rankings and cutting
 </td>
 </tr>
 </table>
-
-<br/>
-
-## 💼 Experience Snapshot
-
-```text
-2025 – 2026   Software Developer (Vue.js, Nuxt, Node.js)   @ Prospiral
-2025 – 2025   Software Developer (Next.js)                @ Libas
-2023 – 2025   Full Stack MERN Developer                    @ Zysoftech
-2022 – 2023   Frontend Developer (React.js, Next.js)       @ Zimo
-2022 – 2022   MERN Stack Intern                             @ Gamica Cloud
-```
-
-<br/>
-
 
 <br/>
 
