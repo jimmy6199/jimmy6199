@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b5876,100:4e4376&height=220&section=header&text=Muhammad%20Jamshaid&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Integration%20Specialist&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b5876,100:4e4376&height=220&section=header&text=Muhammad%20Jamshaid&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://muhammadjamshaiddev.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-Visit-2b5876?style=for-the-badge&logo=vercel&logoColor=white" />
@@ -14,7 +14,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=4E9BFF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+(MERN+%7C+Next.js+%7C+Vue.js);Building+Scalable%2C+AI-Powered+Web+Apps;LangChain+%7C+LangGraph+%7C+RAG+%7C+AI+Agents;4%2B+Years+of+Production+Engineering" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=4E9BFF&center=true&vCenter=true&width=640&lines=I+build+AI+agents+and+the+products+around+them;LangChain+%7C+LangGraph+%7C+MCP+%7C+Multi-agent;RAG+with+citations+%7C+Traced+in+LangSmith;TypeScript+%7C+Next.js+%7C+Node.js+%7C+AWS" alt="Typing SVG" />
 
 </div>
 
@@ -22,13 +22,14 @@
 
 ## 🧭 About Me
 
-I'm a **Full Stack Developer** with nearly **4 years of experience** building scalable, production-grade web applications. I specialize in the **MERN stack, Next.js, and Vue.js**, with hands-on expertise integrating **Generative AI** — OpenAI APIs, LLM-powered features, and AI-driven content generation — into real products used by real users.
+I'm an **AI Engineer and Full-Stack Developer** with nearly **4 years** of shipping production software for teams in the UK, UAE and Pakistan. These days most of my work is **applied AI**: agents that plan, call tools and hand work to each other, and the full-stack products that put them in front of real users.
 
-My focus: **performance, SEO, and clean user experience** — from architecture to deployment.
-
-- 🤖 Building **AI agents and RAG pipelines** with LangChain, LangGraph, tool calling and vector databases (Pinecone)
-- ⚡ Track record of measurable impact — e.g. **40% faster load times** after a React → Next.js migration
-- 🌍 Experience working with remote teams across the **UK, UAE**, and beyond
+- 🤖 **AI agents and multi-agent systems** with LangChain and LangGraph: planners, researchers, reviewers and human approval steps
+- 🔌 **MCP tools and tool calling** with typed schemas (Zod), so agents act on real systems safely
+- 📚 **RAG assistants** that answer from your documents with page-level citations
+- 🔍 **Tracing and evaluation in LangSmith**: every LLM call, tool call and state change, plus eval datasets before shipping
+- ☁️ **Cloud and DevOps**: AWS, Docker, CI/CD and Vercel, from prototype to production
+- 🏗️ **Full-stack SaaS** in TypeScript: Next.js, React, Node.js, NestJS and MongoDB
 
 <br/>
 
@@ -36,43 +37,41 @@ My focus: **performance, SEO, and clean user experience** — from architecture 
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=ts,js,python&theme=dark" />
-
 **AI / LLM**
 
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" />
+<img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/MCP-2b5876?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Multi--Agent-2b5876?style=for-the-badge" />
 <img src="https://img.shields.io/badge/RAG-2b5876?style=for-the-badge" />
-<img src="https://img.shields.io/badge/AI_Agents-2b5876?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Tool_Calling-2b5876?style=for-the-badge" />
 <br/>
 <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
 <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
 <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
 <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-<br/>
 <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Cohere_Embeddings-39594D?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" />
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=ts,js&theme=dark" />
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxt,html,css,tailwind,redux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxt,tailwind,redux&theme=dark" />
 
 **Backend**
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,graphql,redis,rabbitmq&theme=dark" />
 
-**Database & Tools**
+**Databases**
 
-<img src="https://skillicons.dev/icons?i=mongodb,firebase,supabase&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mongodb,redis,supabase,firebase&theme=dark" />
 
-**DevOps & Deployment**
+**Cloud & DevOps**
 
-<img src="https://skillicons.dev/icons?i=aws,vercel,git,github&theme=dark" />
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,vercel,git&theme=dark" />
 
 </div>
 
@@ -84,46 +83,66 @@ My focus: **performance, SEO, and clean user experience** — from architecture 
 <tr>
 <td width="50%" valign="top">
 
-### 🏗️ BuildEase — Construction ERP
-Multi-tenant platform managing projects, clients, inventory, payroll, and invoicing with role-based access control. Implemented waterfall settlements, invoice distribution, and audit-safe recalculations.
+### 🧠 Ask Jimmy
+A multi-agent research assistant that shows which model answered, which sources it used and what the agents did along the way.
 
-**Stack:** Vue.js · Nuxt · Node.js
+**Stack:** LangGraph · LangChain · MCP · TypeScript · NestJS
+<br/>[Read case study →](https://muhammadjamshaiddev.vercel.app/work/ask-jimmy)
 
 </td>
 <td width="50%" valign="top">
 
-### 📖 AI Story Generation Platform
-Integrated the OpenAI API to power interactive, AI-generated children's content — live at **suitedstories.com**.
+### 🩺 MedIntel AI
+A RAG knowledge assistant over a 636-page medical reference, with page-level citations, deployed with CI/CD.
 
-**Stack:** Next.js · OpenAI API · MongoDB
+**Stack:** LangChain · Pinecone · Docker · AWS EC2
+<br/>[Read case study →](https://muhammadjamshaiddev.vercel.app/work/medintel-ai)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📊 Real-Time Job Dashboard
-Automated job scraping and aggregation pipeline with Square payment integration and live data updates.
+### 💎 VEVE Stickerverse
+A Telegram bot and Mini App for buying and selling NFT stickers on TON, hardened across 38 security audit tickets.
 
-**Stack:** Next.js · Oxylabs · MongoDB
+**Stack:** Node.js · Redis · AWS SQS · TON · Telegram Mini Apps
+<br/>[Read case study →](https://muhammadjamshaiddev.vercel.app/work/veve-stickerverse)
 
 </td>
 <td width="50%" valign="top">
 
-### 🛍️ E-Commerce Migration
-Led a full migration from React.js to Next.js, boosting SEO rankings and cutting page load times by **40%**, plus Algolia-powered search and filtering.
+### 🏗️ BuildEase ERP
+A multi-tenant ERP for construction firms: projects, CRM, inventory, payroll, invoicing and joint-venture finance.
 
-**Stack:** Next.js · Algolia
+**Stack:** Vue · Nuxt · Node.js · MongoDB
+<br/>[Read case study →](https://muhammadjamshaiddev.vercel.app/work/buildease-erp)
 
 </td>
 </tr>
 </table>
 
+<div align="center">
+
+**More:** [CLI Coding Agent](https://muhammadjamshaiddev.vercel.app/work/cli-coding-agent) · [OrgUpdate](https://muhammadjamshaiddev.vercel.app/work/orgupdate) · [Libas Collective](https://muhammadjamshaiddev.vercel.app/work/libas-collective) · [Suited Stories](https://muhammadjamshaiddev.vercel.app/work/suited-stories)
+
+</div>
+
+<br/>
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/2b5876/jimmy6199" width="100%" alt="Contribution calendar" />
+
+</div>
+
 <br/>
 
 ## 🎓 Education
 
-**B.S. Computer Science** — UET University · Graduated Dec 2023
+**B.S. Computer Science**, UET · Graduated Dec 2023
 
 <br/>
 
